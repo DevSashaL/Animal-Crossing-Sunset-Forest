@@ -1,4 +1,4 @@
-# Animal-Crossing-Sunset-Forest
+# Animal Crossing: Sunset Forest
 
 **Animal Crossing: Sunset Forest** is a free, open-source, multiplatform cozy life-simulation game inspired by *Animal Crossing: New Horizons* and *Pocket Camp Complete*. Designed around the clean, modular **Unix and BSD philosophy**, it aims to deliver a relaxing, creative, and deeply customizable experience without paywalls or restrictive licensing. 🐱☕
 
